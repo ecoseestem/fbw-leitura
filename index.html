@@ -113,6 +113,13 @@
     line-height:1.05; max-width:720px; margin-bottom:16px; }
   h2 em { font-style:normal; color:var(--cyan); }
   .lede2 { font-size:17px; color:var(--ink60); max-width:680px; margin-bottom:48px; }
+  .brief { border:1px solid var(--line); border-radius:14px; background:var(--panel); overflow:hidden; margin-bottom:96px; }
+  .brief .bp { display:grid; grid-template-columns:180px 1fr; gap:28px; padding:30px 34px; }
+  .brief .bp + .bp { border-top:1px solid var(--line); }
+  .brief .btag { font-family:var(--mono); font-size:10px; letter-spacing:.22em; color:var(--cyan); text-transform:uppercase; padding-top:5px; }
+  .brief p { margin:0; font-size:15.5px; line-height:1.8; color:var(--ink80); }
+  .brief p b { color:var(--ink); }
+  @media (max-width:720px){ .brief .bp { grid-template-columns:1fr; gap:10px; } }
 
   /* numbered card (computelock skeleton) */
   .card { border:1px solid var(--line); border-radius:14px; background:var(--panel);
@@ -258,9 +265,26 @@
   </div>
 </div>
 
-<!-- ======================= 01 GRUPO ======================= -->
+<!-- ======================= 01 SUMARIO EXECUTIVO ======================= -->
 <section class="wrap">
-  <div class="sec-head"><span class="num">01</span><span class="rule"></span><span class="tag">Arquitetura societária</span></div>
+  <div class="sec-head"><span class="num">01</span><span class="rule"></span><span class="tag">Leitura em 3 minutos</span></div>
+  <h2>Sumário<br><em>Executivo.</em></h2>
+  <div class="brief">
+    <div class="bp"><span class="btag">O grupo</span>
+      <p><b>A Cerocha não é uma fábrica, é uma arquitetura.</b> O CNPJ do contrato é só a ponta: por trás existe um grupo familiar de segunda geração (CEROCHA = Ceron + Rocha, fundado em 2002 por Aldo Ceron e Luiz Rocha) que separou patrimônio, tesouraria, operação e logística em entidades distintas. A holding protege o capital, a factoring própria fomenta a cadeia de lojistas, três operacionais dividem a planta no complexo KM5 em Mirassol e a transportadora entrega o produto. Dos 729 fabricantes da microrregião, nenhum tem essa separação; dos 31 factoring da região, só o dela pertence a um grupo industrial.</p>
+    </div>
+    <div class="bp"><span class="btag">O terreno</span>
+      <p><b>O polo é denso e está se movendo.</b> A microrregião concentra 729 fabricantes, 90% faturando menos de R$ 360 mil, enquanto o topo é de meia dúzia de veteranos. Nacionalmente são 1.120 grupos industriais relevantes disputando os mesmos corredores de home center. A Cerocha foge da guerra de preço da cauda com três ativos: marca de 25 anos, gabinete MDF técnico para banheiro e cozinha, e distribuição nacional via cadeias de varejo.</p>
+    </div>
+    <div class="bp"><span class="btag">O desafio</span>
+      <p><b>O que ela tem de único e o maior desafio.</b> Único: veterania com estrutura moderna e duas frentes de receita, Cerocha B2B + Riverzza D2C saindo da mesma planta. O maior desafio não é concorrente: é ser refém de meia dúzia de compradores gigantes vendendo um produto que 650 vizinhos conseguem imitar. Home centers ditam prazo, margem e permanência na gôndola, e a saída é exatamente o que a Riverzza ensaia: canal próprio.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 02 GRUPO ======================= -->
+<section class="wrap">
+  <div class="sec-head"><span class="num">02</span><span class="rule"></span><span class="tag">Arquitetura societária</span></div>
   <h2>Cinco CNPJs. Um complexo.<br><em>Duas gerações.</em></h2>
   <p class="lede2">O CNPJ do contrato é uma holding. A partir dele, reconstruímos o grafo completo do grupo: patrimônio, tesouraria, fábrica, logística e a marca digital da segunda geração.</p>
 
@@ -342,7 +366,7 @@
 
 <!-- ======================= 02 POLO ======================= -->
 <section class="wrap">
-  <div class="sec-head"><span class="num">02</span><span class="rule"></span><span class="tag">O campo de batalha</span></div>
+  <div class="sec-head"><span class="num">03</span><span class="rule"></span><span class="tag">O campo de batalha</span></div>
   <h2>729 concorrentes.<br><em>Uma pirâmide brutal.</em></h2>
   <p class="lede2">Fabricantes de móveis ativos na microrregião Mirassol · Jaci · Rio Preto, por faixa de faturamento. A base é uma cauda de marcenarias; o topo é outra liga.</p>
 
@@ -394,7 +418,7 @@
 
 <!-- ======================= 03 NACIONAL ======================= -->
 <section class="wrap">
-  <div class="sec-head"><span class="num">03</span><span class="rule"></span><span class="tag">A arena nacional</span></div>
+  <div class="sec-head"><span class="num">04</span><span class="rule"></span><span class="tag">A arena nacional</span></div>
   <h2>1.120 industriais acima de R$ 4,8 M.<br><em>Esse é o campeonato real.</em></h2>
   <p class="lede2">Censo completo dos fabricantes de móveis do Brasil, por faixa de faturamento. A Cerocha vende nacional: sua arena não são os 729 vizinhos do polo, é esta.</p>
 
@@ -460,7 +484,7 @@
 
 <!-- ======================= 04 POSIÇÃO ======================= -->
 <section class="wrap">
-  <div class="sec-head"><span class="num">04</span><span class="rule"></span><span class="tag">Posição</span></div>
+  <div class="sec-head"><span class="num">05</span><span class="rule"></span><span class="tag">Posição</span></div>
   <h2>Duas frentes de receita.<br><em>Um gap digital de 68%.</em></h2>
   <p class="lede2">Onde a Cerocha está no xadrez: nicho defensável, canal que os vizinhos não têm e duas marcas para dois públicos.</p>
 
@@ -502,7 +526,7 @@
 
 <!-- ======================= 04 CANAL ======================= -->
 <section class="wrap">
-  <div class="sec-head"><span class="num">05</span><span class="rule"></span><span class="tag">Canal de distribuição</span></div>
+  <div class="sec-head"><span class="num">06</span><span class="rule"></span><span class="tag">Canal de distribuição</span></div>
   <h2>2.408 pontos de varejo.<br><em>Mapeados por município.</em></h2>
   <p class="lede2">Lojas de móveis e material de construção ativas na microrregião. Onde a Cerocha vende via cadeia nacional, e onde está cega.</p>
 
@@ -557,7 +581,7 @@
 
 <!-- ======================= 05 WIRE ======================= -->
 <section class="wrap">
-  <div class="sec-head"><span class="num">06</span><span class="rule"></span><span class="tag">O wire está ligado</span></div>
+  <div class="sec-head"><span class="num">07</span><span class="rule"></span><span class="tag">O wire está ligado</span></div>
   <h2>Isto não é um relatório.<br><em>É um instrumento de voo.</em></h2>
   <p class="lede2">Um prompt escreve um texto sobre a empresa. O Fly-By-Wire mantém 744 CNPJs sob observação, re-faz o censo da arena a cada ciclo e devolve o delta: quem entrou, quem saiu, quem cresceu. Em menos de 24 h o wire já rodou duas varreduras completas sobre esta leitura.</p>
 
@@ -614,23 +638,6 @@
       <h3>Método e limites</h3>
       <p class="cap">Fonte: base cadastral empresarial enriquecida, georreferenciada por estabelecimento. ~18.700 créditos consumidos nesta leitura (investigação + 2 varreduras), todos persistidos em cache local.</p>
       <div class="callout amber"><b>Nota de honestidade:</b> a receita do grupo está pulverizada entre as operacionais por arquitetura contábil; o consolidado exato não é leitível de fora. O resto da análise não depende disso.</div>
-    </div>
-  </div>
-</section>
-
-<!-- ======================= 07 BRIEFING ======================= -->
-<section class="wrap">
-  <div class="sec-head"><span class="num">07</span><span class="rule"></span><span class="tag">Briefing · 3 minutos</span></div>
-  <h2>O fundamental,<br><em>sem rodeio.</em></h2>
-
-  <div class="card" data-n="18">
-    <h3>Briefing executivo</h3>
-    <div class="panel"><div class="phead"><span>BRIEFING · CEROCHA</span><span>LEITURA EM 3 PARÁGRAFOS</span></div>
-      <div class="pbody" style="padding:18px 22px; line-height:1.75">
-        <p><b>A Cerocha não é uma fábrica, é uma arquitetura.</b> O CNPJ do contrato é só a ponta: por trás existe um grupo familiar de segunda geração (CEROCHA = Ceron + Rocha, fundado em 2002 por Aldo Ceron e Luiz Rocha) que separou patrimônio, tesouraria, operação e logística em entidades distintas. A holding protege o capital, a factoring própria fomenta a cadeia de lojistas, três operacionais dividem a planta no complexo KM5 em Mirassol e a transportadora entrega o produto. Dos 729 fabricantes da microrregião, nenhum tem essa separação; dos 31 factoring da região, só o dela pertence a um grupo industrial.</p>
-        <p><b>O terreno é denso e está se movendo.</b> O polo concentra 729 fabricantes, 90% faturando menos de R$ 360 mil, enquanto o topo é de meia dúzia de veteranos. Nacionalmente são 1.120 grupos industriais relevantes disputando os mesmos corredores de home center. A Cerocha foge da guerra de preço da cauda com três ativos: marca de 25 anos, gabinete MDF técnico para banheiro e cozinha, e distribuição nacional via cadeias de varejo.</p>
-        <p><b>O que ela tem de único e o maior desafio.</b> Único: veterania com estrutura moderna e duas frentes de receita, Cerocha B2B + Riverzza D2C saindo da mesma planta. O maior desafio não é concorrente: é ser refém de meia dúzia de compradores gigantes vendendo um produto que 650 vizinhos conseguem imitar. Home centers ditam prazo, margem e permanência na gôndola, e a saída é exatamente o que a Riverzza ensaia: canal próprio.</p>
-      </div>
     </div>
   </div>
 </section>
